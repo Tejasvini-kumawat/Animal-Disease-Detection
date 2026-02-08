@@ -1,0 +1,59 @@
+DOG SKIN DISEASE DETECTION - MODEL ACCURACY RESULTS
+=====================================================
+
+CNN (MOBILENETV2) TRAINING RESULTS
+-----------------------------------
+Dataset Information:
+- Training samples: 3,022 images
+- Validation samples: 860 images
+- Test samples: 433 images
+- Classes: 6 (Dermatitis, Fungal_infections, Healthy, Hypersensitivity, demodicosis, ringworm)
+- Architecture: MobileNetV2 (Transfer Learning)
+
+Training Progress:
+Epoch 1:  Train Acc: 34.12% | Val Acc: 51.16%
+Epoch 2:  Train Acc: 56.42% | Val Acc: 67.67%
+Epoch 3:  Train Acc: 63.14% | Val Acc: 70.23%
+Epoch 4:  Train Acc: 66.84% | Val Acc: 71.40%
+Epoch 5:  Train Acc: 69.32% | Val Acc: 72.33%
+Epoch 6:  Train Acc: 71.84% | Val Acc: 74.07%
+Epoch 7:  Train Acc: 72.14% | Val Acc: 74.53%
+Epoch 8:  Train Acc: 73.20% | Val Acc: 75.23%
+Epoch 9:  Train Acc: 73.92% | Val Acc: 76.86%
+Epoch 10: Train Acc: 74.12% | Val Acc: 78.60%
+Epoch 11: Train Acc: 74.19% | Val Acc: 78.14%
+Epoch 12: Train Acc: 75.61% | Val Acc: 77.44%
+Epoch 13: Train Acc: 74.85% | Val Acc: 78.26%
+Epoch 14: Train Acc: 76.17% | Val Acc: 79.65%
+Epoch 15: Train Acc: 77.13% | Val Acc: 77.67%
+Epoch 16: Train Acc: 76.37% | Val Acc: 78.49%
+Epoch 17: Train Acc: 77.33% | Val Acc: 78.72%
+Epoch 18: Train Acc: 77.86% | Val Acc: 79.77%
+Epoch 19: Train Acc: 77.30% | Val Acc: 78.95%
+Epoch 20: Train Acc: 78.82% | Val Acc: 79.77%
+
+FINAL RESULTS:
+-------------
+- Best Validation Accuracy: 79.77%
+- Final Training Accuracy: 78.82%
+- Final Validation Accuracy: 79.77%
+- Model Saved: dog_skin_disease_model_pytorch.pth
+
+ML algorithms
+===============================
+
+ FINAL LEADERBOARD:
+------------------
+1. Random Forest           - 87.53% 
+
+3. SVM (RBF)              - 78.06% 
+4. 4th Decision Tree         - 75.98% 
+5. 5th KNN                   - 75.29% 
+6. 6th SVM (Linear)          - 71.82% 
+7. 7th Logistic Regression   - 69.98% 
+8. 8th Naive Bayes           - 42.49% 
+
+
+
+
+
